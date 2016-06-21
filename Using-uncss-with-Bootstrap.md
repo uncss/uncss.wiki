@@ -1,7 +1,15 @@
 For Bootstrap 3.x, specifically v3.3.6, you can use the following as `ignore` option, via <https://github.com/giakki/uncss/issues/139#issuecomment-227308256>.
 
 ```js
-[/\.fade/, /\.modal/, '.affix', /\.tooltip/, /\.popover/, /\.collaps/, /\.carousel-inner/]
+[
+  /\.fade/,
+  /\.modal/,
+  '.affix',
+  /\.tooltip/,
+  /\.popover/,
+  /\.collaps/,
+  /\.carousel-inner/
+]
 ```
 
 Note that this will result is bigger CSS but it's probably the safest. If you want to have the best possible result, either compile only the LESS components you use, or use the [customizer](https://getbootstrap.com/customize/) (which will be removed in v4).
