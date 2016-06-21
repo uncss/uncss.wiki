@@ -12,4 +12,4 @@ For Bootstrap 3.x, specifically v3.3.6, you can use the following as `ignore` op
 ]
 ```
 
-Note that this will result is bigger CSS but it's probably the safest. If you want to have the best possible result, either compile only the LESS components you use, or use the [customizer](https://getbootstrap.com/customize/) (which will be removed in v4).
+Note that this will result in bigger CSS but it's probably the safest. If you want to have the best possible result, either compile only the LESS components you use, or use the [customizer](https://getbootstrap.com/customize/) (which will be removed in v4).
