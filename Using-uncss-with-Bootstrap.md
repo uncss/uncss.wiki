@@ -9,6 +9,7 @@ For Bootstrap 3.x, specifically v3.3.6, you can use the following as the `ignore
     /\.collaps/,
     /\.fade/,
     /\.has/,
+    /\.help/,
     /\.in/,
     /\.modal/,
     /\.open/,
