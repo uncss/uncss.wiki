@@ -4,7 +4,6 @@ For Bootstrap 3.x, specifically v3.3.6, you can use the following as the `ignore
 [
     /\.affix/,
     /\.alert/,
-    /\.carousel-inner/,
     /\.close/,
     /\.collaps/,
     /\.fade/,
